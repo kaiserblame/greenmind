@@ -9,3 +9,12 @@ html/
 js/
 public/
 README.md
+
+
+### Technolgies Used:
+
+html
+css
+JS
+
+Libraries
